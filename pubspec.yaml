@@ -1,0 +1,35 @@
+name: ph_crop_varieties
+description: Offline Flutter package for Philippine crop-variety lookups by line code, region, growth stage, and variety name.
+version: 0.1.0
+homepage: https://pub.dev/packages/ph_crop_varieties
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+platforms:
+  android:
+  ios:
+  linux:
+  macos:
+  web:
+  windows:
+
+topics:
+  - philippines
+  - agriculture
+  - crops
+  - offline
+
+flutter:
+  assets:
+    - lib/data/varieties_clean.json

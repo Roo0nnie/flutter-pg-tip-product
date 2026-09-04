@@ -1,0 +1,14 @@
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+build/
+coverage/
+pubspec.lock
+
+# IDE and operating-system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

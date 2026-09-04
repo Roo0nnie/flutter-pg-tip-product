@@ -1,0 +1,170 @@
+import 'package:flutter/services.dart';
+
+import 'crop_variety.dart';
+import 'crop_variety_data_exception.dart';
+import 'crop_variety_data_source.dart';
+
+/// Provides cached, offline lookups over the bundled crop-variety data.
+final class CropVarietyRepository {
+  /// Creates a repository backed by this package's bundled JSON asset.
+  CropVarietyRepository({AssetBundle? assetBundle})
+      : this._(
+          CropVarietyDataSource(
+            () => (assetBundle ?? rootBundle).loadString(_packageAssetPath),
+          ),
+        );
+
+  /// Creates a repository with an injected JSON loader.
+  ///
+  /// This is useful for tests and applications that manage their own trusted
+  /// copy of the same data contract.
+  CropVarietyRepository.fromJsonLoader(Future<String> Function() jsonLoader)
+      : this._(CropVarietyDataSource(jsonLoader));
+
+  CropVarietyRepository._(this._dataSource);
+
+  static const _packageAssetPath =
+      'packages/ph_crop_varieties/lib/data/varieties_clean.json';
+
+  final CropVarietyDataSource _dataSource;
+  List<CropVariety>? _cachedVarieties;
+  Future<List<CropVariety>>? _loadInProgress;
+
+  /// Returns all choices matching [lineCode], [region], and [growthStage].
+  ///
+  /// Identical choices are returned once. Distinct choices remain separate
+  /// even when they share the same variety ID.
+  Future<List<CropVariety>> getVarieties({
+    required String lineCode,
+    required int region,
+    required String growthStage,
+  }) async {
+    final normalizedLineCode = _normalizeLineCode(lineCode);
+    final normalizedGrowthStage = _normalizeGrowthStage(growthStage);
+    if (normalizedLineCode.isEmpty ||
+        normalizedGrowthStage.isEmpty ||
+        region < 1 ||
+        region > 13) {
+      return const <CropVariety>[];
+    }
+
+    final varieties = await _loadVarieties();
+    final matchesByKey = <({
+      String lineCode,
+      int region,
+      String growthStage,
+      String varietyName,
+      int varietyId,
+    }),
+        CropVariety>{};
+
+    for (final variety in varieties) {
+      final sourceGrowthStage = variety.growthStage;
+      if (_normalizeLineCode(variety.lineCode) != normalizedLineCode ||
+          variety.region != region ||
+          sourceGrowthStage == null ||
+          _normalizeGrowthStage(sourceGrowthStage) != normalizedGrowthStage) {
+        continue;
+      }
+
+      final key = (
+        lineCode: normalizedLineCode,
+        region: variety.region,
+        growthStage: normalizedGrowthStage,
+        varietyName: _normalizeVarietyName(variety.varietyName),
+        varietyId: variety.varietyId,
+      );
+      matchesByKey.putIfAbsent(key, () => variety);
+    }
+
+    final matches = matchesByKey.values.toList()
+      ..sort((left, right) {
+        final nameComparison = _normalizeVarietyName(left.varietyName)
+            .compareTo(_normalizeVarietyName(right.varietyName));
+        if (nameComparison != 0) {
+          return nameComparison;
+        }
+        return left.varietyId.compareTo(right.varietyId);
+      });
+    return List<CropVariety>.unmodifiable(matches);
+  }
+
+  /// Resolves one farmer-selected variety under the complete lookup key.
+  ///
+  /// Returns `null` when the selection does not exist. Throws
+  /// [CropVarietyDataException] when the exact selected name maps to multiple
+  /// IDs under the same line code, region, and growth stage.
+  Future<CropVariety?> findVariety({
+    required String lineCode,
+    required int region,
+    required String growthStage,
+    required String varietyName,
+  }) async {
+    final normalizedName = _normalizeVarietyName(varietyName);
+    if (normalizedName.isEmpty) {
+      return null;
+    }
+
+    final choices = await getVarieties(
+      lineCode: lineCode,
+      region: region,
+      growthStage: growthStage,
+    );
+    final matches = choices
+        .where(
+          (choice) =>
+              _normalizeVarietyName(choice.varietyName) == normalizedName,
+        )
+        .toList(growable: false);
+    if (matches.isEmpty) {
+      return null;
+    }
+
+    final ids = matches.map((choice) => choice.varietyId).toSet().toList()
+      ..sort();
+    if (ids.length > 1) {
+      throw CropVarietyDataException(
+        'The crop variety selection is ambiguous for '
+        'lineCode "${_normalizeLineCode(lineCode)}", '
+        'Region $region, growthStage '
+        '"${_normalizeGrowthStage(growthStage)}", and varietyName '
+        '"${varietyName.trim()}": IDs ${ids.join(', ')}.',
+      );
+    }
+
+    return matches.first;
+  }
+
+  Future<List<CropVariety>> _loadVarieties() async {
+    final cached = _cachedVarieties;
+    if (cached != null) {
+      return cached;
+    }
+
+    final existingLoad = _loadInProgress;
+    if (existingLoad != null) {
+      return existingLoad;
+    }
+
+    final load = _dataSource.load();
+    _loadInProgress = load;
+    try {
+      final varieties = await load;
+      final immutable = List<CropVariety>.unmodifiable(varieties);
+      _cachedVarieties = immutable;
+      return immutable;
+    } finally {
+      if (identical(_loadInProgress, load)) {
+        _loadInProgress = null;
+      }
+    }
+  }
+
+  static String _normalizeLineCode(String value) => value.trim().toUpperCase();
+
+  static String _normalizeGrowthStage(String value) =>
+      value.trim().toLowerCase();
+
+  static String _normalizeVarietyName(String value) =>
+      value.trim().toLowerCase();
+}
