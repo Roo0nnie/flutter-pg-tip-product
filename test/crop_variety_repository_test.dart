@@ -7,6 +7,87 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
   group('CropVarietyRepository fixtures', () {
+    test('discovers valid growth stages in numeric day order', () async {
+      final repository = _repository(<Map<String, Object?>>[
+        _record(
+          varietyId: 1,
+          lineCode: 'RC',
+          varietyName: 'LATE',
+          growthStage: ' DAYS135 ',
+          region: 3,
+        ),
+        _record(
+          varietyId: 2,
+          lineCode: ' rc ',
+          varietyName: 'EARLY',
+          growthStage: 'days100',
+          region: 3,
+        ),
+        _record(
+          varietyId: 3,
+          lineCode: 'RC',
+          varietyName: 'MIDDLE',
+          growthStage: 'days114',
+          region: 3,
+        ),
+        _record(
+          varietyId: 4,
+          lineCode: 'RC',
+          varietyName: 'DUPLICATE STAGE',
+          growthStage: 'DAYS100',
+          region: 3,
+        ),
+        _record(
+          varietyId: 5,
+          lineCode: 'RC',
+          varietyName: 'MISSING STAGE',
+          growthStage: null,
+          region: 3,
+        ),
+        _record(
+          varietyId: 6,
+          lineCode: 'RC',
+          varietyName: 'INVALID STAGE',
+          growthStage: 'seedling',
+          region: 3,
+        ),
+        _record(
+          varietyId: 7,
+          lineCode: 'RC',
+          varietyName: 'OTHER REGION',
+          growthStage: 'days120',
+          region: 4,
+        ),
+      ]);
+
+      final stages = await repository.getGrowthStages(
+        lineCode: ' rc ',
+        region: 3,
+      );
+
+      expect(stages, orderedEquals(<String>['days100', 'days114', 'days135']));
+      expect(() => stages.add('days180'), throwsUnsupportedError);
+    });
+
+    test('returns no growth stages for a region without records', () async {
+      final repository = _repository(<Map<String, Object?>>[
+        _record(
+          varietyId: 406,
+          lineCode: 'CR',
+          varietyName: 'PSB Cn-01 (USMARC 104)',
+          growthStage: 'days120',
+          region: 1,
+        ),
+      ]);
+
+      final stages = await repository.getGrowthStages(
+        lineCode: 'CR',
+        region: 10,
+      );
+
+      expect(stages, isEmpty);
+    });
+
     test('filters normalized keys, removes exact duplicates, and sorts',
         () async {
       final repository = _repository(<Map<String, Object?>>[
@@ -306,6 +387,17 @@ void main() {
   });
 
   group('bundled production data', () {
+    test('discovers no growth stages for Region 10', () async {
+      final repository = CropVarietyRepository();
+
+      final stages = await repository.getGrowthStages(
+        lineCode: 'RC',
+        region: 10,
+      );
+
+      expect(stages, isEmpty);
+    });
+
     test('resolves ID 406 for Regions 1 and 13', () async {
       final repository = CropVarietyRepository();
 

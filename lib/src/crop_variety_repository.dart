@@ -30,6 +30,50 @@ final class CropVarietyRepository {
   List<CropVariety>? _cachedVarieties;
   Future<List<CropVariety>>? _loadInProgress;
 
+  /// Returns the selectable growth stages available for [lineCode] and
+  /// [region], ordered by their numeric day value.
+  ///
+  /// Only normalized `daysN` values where `N` is positive are returned.
+  Future<List<String>> getGrowthStages({
+    required String lineCode,
+    required int region,
+  }) async {
+    final normalizedLineCode = _normalizeLineCode(lineCode);
+    if (normalizedLineCode.isEmpty || region < 1 || region > 13) {
+      return const <String>[];
+    }
+
+    final varieties = await _loadVarieties();
+    final stages = <String>{};
+    for (final variety in varieties) {
+      if (_normalizeLineCode(variety.lineCode) != normalizedLineCode ||
+          variety.region != region) {
+        continue;
+      }
+
+      final sourceStage = variety.growthStage;
+      if (sourceStage == null) {
+        continue;
+      }
+      final normalizedStage = _normalizeGrowthStage(sourceStage);
+      final match = RegExp(r'^days([0-9]+)$').firstMatch(normalizedStage);
+      final days = match == null ? null : int.tryParse(match.group(1)!);
+      if (days == null || days < 1) {
+        continue;
+      }
+      stages.add(normalizedStage);
+    }
+
+    final sorted = stages.toList()
+      ..sort((left, right) {
+        final leftDays = int.parse(left.substring(4));
+        final rightDays = int.parse(right.substring(4));
+        final dayComparison = leftDays.compareTo(rightDays);
+        return dayComparison != 0 ? dayComparison : left.compareTo(right);
+      });
+    return List<String>.unmodifiable(sorted);
+  }
+
   /// Returns all choices matching [lineCode], [region], and [growthStage].
   ///
   /// Identical choices are returned once. Distinct choices remain separate

@@ -2,12 +2,13 @@
 
 Offline Flutter lookups for Philippine crop varieties using the PCIC/PABS reference data bundled with the package.
 
-The package filters varieties using the farmer's crop line code, selected farm region, and growth stage. The farmer then selects a variety name from that list, and the returned `CropVariety.varietyId` is the value a consuming application can place in its on-premises PABS payload.
+The package filters varieties using a crop line code, exact region, and growth stage. The farmer then selects a variety name from that list, and the returned `CropVariety.varietyId` is the value a consuming application can place in its on-premises PABS payload.
 
 ## Features
 
 - Works offline with a bundled JSON asset
 - Filters by exact region and normalized line code and growth stage
+- Discovers the available growth stages for a line code and region
 - Resolves the selected variety name to its source variety ID
 - Allows the same variety ID across regions, stages, or distinct choices
 - Removes only completely identical choices from lookup results
@@ -35,6 +36,11 @@ import 'package:ph_crop_varieties/ph_crop_varieties.dart';
 ```dart
 final repository = CropVarietyRepository();
 
+final growthStages = await repository.getGrowthStages(
+  lineCode: 'CR',
+  region: 1,
+); // [days100, days110, days120, days130]
+
 final varieties = await repository.getVarieties(
   lineCode: 'CR',
   region: 1,
@@ -51,7 +57,7 @@ final selected = await repository.findVariety(
 final varietyIdForPabs = selected?.varietyId; // 406
 ```
 
-`getVarieties` returns an immutable, alphabetically sorted list. It returns an empty list when there are no matching records. `findVariety` returns `null` when the selected name is absent.
+`getGrowthStages` returns an immutable list in numeric day order. `getVarieties` returns an immutable, alphabetically sorted list. Both return an empty list when there are no matching records. `findVariety` returns `null` when the selected name is absent.
 
 Use `getVarieties` with the first three parameters to populate the farmer's
 variety choices. Use `findVariety` with all four parameters, including the
@@ -120,8 +126,8 @@ The current data has no Region 10 records, so Region 10 lookups return an empty 
 The future RCCR integration should:
 
 1. Map rice to `RC` and corn to `CR`.
-2. Resolve the region from the farmer's selected approved farm.
-3. Ask the package for varieties matching the selected growth stage.
+2. Resolve the region from the farmer's registered address.
+3. Ask the package for available growth stages, then varieties matching the selected stage.
 4. Keep the selected `CropVariety` object.
 5. Store `selected.varietyName` as the displayed form value.
 6. Store `selected.varietyId` as `lot.pabsVarietyId`.

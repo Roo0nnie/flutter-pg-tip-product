@@ -10,6 +10,14 @@ Future<void> main() async {
   const varietyName = 'PSB Cn-01 (USMARC 104)';
 
   final repository = CropVarietyRepository();
+  final growthStages = await repository.getGrowthStages(
+    lineCode: lineCode,
+    region: region,
+  );
+  if (!growthStages.contains(growthStage)) {
+    throw StateError('The growth stage is unavailable for this region.');
+  }
+
   final selected = await repository.findVariety(
     lineCode: lineCode,
     region: region,

@@ -1,7 +1,9 @@
 name: ph_crop_varieties
 description: Offline Flutter package for Philippine crop-variety lookups by line code, region, growth stage, and variety name.
-version: 0.1.0
+version: 0.2.0
 homepage: https://pub.dev/packages/ph_crop_varieties
+repository: https://github.com/Roo0nnie/flutter-pg-crop-varieties
+issue_tracker: https://github.com/Roo0nnie/flutter-pg-crop-varieties/issues
 
 environment:
   sdk: ">=3.4.0 <4.0.0"
