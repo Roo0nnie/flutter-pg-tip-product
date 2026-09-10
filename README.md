@@ -100,11 +100,12 @@ Use `getVarieties` with the first three parameters to populate the farmer's
 variety choices. Use `findVariety` with all four parameters, including the
 farmer-selected `varietyName`, to resolve the specific source `varietyId`.
 
-## Manual four-parameter verification
+## Manual stage-first verification for actual varieties
 
-Developers can run the manual lookup test with values supplied from the
-command line. This exercises the bundled production data and prints the exact
-record that will supply the PABS variety ID.
+Developers maintaining actual-variety or HV stage-first consumers can run the
+manual four-parameter lookup test with values supplied from the command line.
+This exercises the bundled production data and prints the exact record that
+will supply the PABS variety ID.
 
 From the package root in PowerShell, run:
 
@@ -134,9 +135,10 @@ test fails with a clear message when a parameter is missing or invalid, when
 the complete selection does not exist, or when the complete selection is
 ambiguous.
 
-## Lookup contract
+## Stage-first lookup contract for actual and HV varieties
 
-Use these three values to populate a variety dropdown:
+For actual-variety and HV consumers, use these three values to populate a
+variety dropdown:
 
 - `lineCode`: `RC` for rice or `CR` for corn
 - `region`: the exact integer region belonging to the selected farm
@@ -160,15 +162,16 @@ The current data has no Region 10 records, so Region 10 lookups return an empty 
 
 ## Future Farmers App integration
 
-The future RCCR integration should:
+The future RCCR generic-variety integration should:
 
 1. Map rice to `RC` and corn to `CR`.
 2. Resolve the region from the farmer's registered address.
-3. Ask the package for available growth stages, then varieties matching the selected stage.
-4. Keep the selected `CropVariety` object.
-5. Store `selected.varietyName` as the displayed form value.
-6. Store `selected.varietyId` as `lot.pabsVarietyId`.
-7. Send that existing `varietyId` field through the mobile and backend payload to PABS.
+3. Call `getGenericVarieties(lineCode: lineCode, region: region)` to populate the generic choices for that exact region.
+4. After the farmer chooses a name, call `findGenericVariety(lineCode: lineCode, region: region, varietyName: varietyName)`.
+5. Keep the returned `CropVariety` object; its `growthStage` is the source stage, so RCCR does not ask for growth stage first.
+6. Store `selected.varietyName` as the displayed form value.
+7. Store `selected.varietyId` as `lot.pabsVarietyId`.
+8. Send that existing `varietyId` field through the mobile and backend payload to PABS.
 
 The package does not make network calls or send data to PABS. It supplies the authoritative source ID to the consuming application.
 
