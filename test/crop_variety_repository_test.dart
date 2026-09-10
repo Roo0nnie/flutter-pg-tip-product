@@ -7,6 +7,221 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
   group('CropVarietyRepository fixtures', () {
+    test('returns only line-specific generic varieties for the exact region',
+        () async {
+      final repository = _repository(<Map<String, Object?>>[
+        _record(
+          varietyId: 419,
+          lineCode: 'CR',
+          varietyName: 'CORN 100 DAYS',
+          growthStage: 'days100',
+          region: 1,
+        ),
+        _record(
+          varietyId: 421,
+          lineCode: ' cr ',
+          varietyName: ' CORN 150 DAYS ',
+          growthStage: 'days130',
+          region: 1,
+        ),
+        _record(
+          varietyId: 406,
+          lineCode: 'CR',
+          varietyName: 'PSB Cn-01 (USMARC 104)',
+          growthStage: 'days120',
+          region: 1,
+        ),
+        _record(
+          varietyId: 489,
+          lineCode: 'CR',
+          varietyName: 'HYBRID',
+          growthStage: 'days120',
+          region: 1,
+        ),
+        _record(
+          varietyId: 420,
+          lineCode: 'CR',
+          varietyName: 'CORN 120 DAYS',
+          growthStage: 'days120',
+          region: 3,
+        ),
+        _record(
+          varietyId: 414,
+          lineCode: 'RC',
+          varietyName: 'RICE100DAYS',
+          growthStage: 'days100',
+          region: 1,
+        ),
+      ]);
+
+      final choices = await repository.getGenericVarieties(
+        lineCode: ' cr ',
+        region: 1,
+      );
+
+      expect(
+        choices.map(
+          (item) => (item.varietyName.trim(), item.varietyId, item.growthStage),
+        ),
+        <(String, int, String?)>[
+          ('CORN 100 DAYS', 419, 'days100'),
+          ('CORN 150 DAYS', 421, 'days130'),
+        ],
+      );
+    });
+
+    test('finds a generic variety without using growth stage as an input',
+        () async {
+      final repository = _repository(<Map<String, Object?>>[
+        _record(
+          varietyId: 421,
+          lineCode: 'CR',
+          varietyName: 'CORN 150 DAYS',
+          growthStage: 'days130',
+          region: 1,
+        ),
+      ]);
+
+      final selected = await repository.findGenericVariety(
+        lineCode: 'cr',
+        region: 1,
+        varietyName: ' corn150days ',
+      );
+
+      expect(selected?.varietyId, 421);
+      expect(selected?.growthStage, 'days130');
+    });
+
+    test('keeps only uniquely resolvable generic name groups', () async {
+      final repository = _repository(<Map<String, Object?>>[
+        _record(
+          varietyId: 414,
+          lineCode: 'RC',
+          varietyName: 'RICE100DAYS',
+          growthStage: 'days100',
+          region: 3,
+        ),
+        _record(
+          varietyId: 414,
+          lineCode: ' rc ',
+          varietyName: ' RICE 100 DAYS ',
+          growthStage: ' DAYS100 ',
+          region: 3,
+        ),
+        _record(
+          varietyId: 416,
+          lineCode: 'RC',
+          varietyName: 'RICE120DAYS',
+          growthStage: 'days120',
+          region: 3,
+        ),
+        _record(
+          varietyId: 999,
+          lineCode: 'RC',
+          varietyName: 'RICE 120 DAYS',
+          growthStage: 'days120',
+          region: 3,
+        ),
+        _record(
+          varietyId: 417,
+          lineCode: 'RC',
+          varietyName: 'RICE130DAYS',
+          growthStage: null,
+          region: 3,
+        ),
+        _record(
+          varietyId: 426,
+          lineCode: 'RC',
+          varietyName: 'RICE135DAYS',
+          growthStage: 'seedling',
+          region: 3,
+        ),
+      ]);
+
+      final choices = await repository.getGenericVarieties(
+        lineCode: 'RC',
+        region: 3,
+      );
+
+      expect(choices, hasLength(1));
+      expect(choices.single.varietyId, 414);
+      expect(() => choices.add(choices.single), throwsUnsupportedError);
+      expect(
+        await repository.findGenericVariety(
+          lineCode: 'RC',
+          region: 3,
+          varietyName: 'RICE120DAYS',
+        ),
+        isNull,
+      );
+    });
+
+    test('rejects source data with non-positive variety IDs', () async {
+      for (final invalidId in <int>[0, -1]) {
+        final repository = _repository(<Map<String, Object?>>[
+          _record(
+            varietyId: invalidId,
+            lineCode: 'RC',
+            varietyName: 'RICE140DAYS',
+            growthStage: 'days140',
+            region: 3,
+          ),
+        ]);
+
+        await expectLater(
+          repository.getGenericVarieties(lineCode: 'RC', region: 3),
+          throwsA(
+            isA<CropVarietyDataException>().having(
+              (error) => error.message,
+              'message',
+              contains('must be a positive integer'),
+            ),
+          ),
+          reason: 'varietyID $invalidId must fail strict source parsing',
+        );
+      }
+    });
+
+    test('sorts by maturity embedded in the generic name', () async {
+      final repository = _repository(<Map<String, Object?>>[
+        _record(
+          varietyId: 448,
+          lineCode: 'RC',
+          varietyName: 'RICE140DAYS',
+          growthStage: 'days130',
+          region: 1,
+        ),
+        _record(
+          varietyId: 414,
+          lineCode: 'RC',
+          varietyName: 'RICE100DAYS',
+          growthStage: 'days100',
+          region: 1,
+        ),
+        _record(
+          varietyId: 453,
+          lineCode: 'RC',
+          varietyName: 'RICE125DAYS',
+          growthStage: 'days120',
+          region: 1,
+        ),
+      ]);
+
+      final choices = await repository.getGenericVarieties(
+        lineCode: 'RC',
+        region: 1,
+      );
+
+      expect(
+        choices.map((item) => item.varietyName),
+        <String>['RICE100DAYS', 'RICE125DAYS', 'RICE140DAYS'],
+      );
+      expect(
+        await repository.getGenericVarieties(lineCode: 'HV', region: 1),
+        isEmpty,
+      );
+    });
+
     test('discovers valid growth stages in numeric day order', () async {
       final repository = _repository(<Map<String, Object?>>[
         _record(

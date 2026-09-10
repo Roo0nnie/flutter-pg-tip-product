@@ -30,6 +30,96 @@ final class CropVarietyRepository {
   List<CropVariety>? _cachedVarieties;
   Future<List<CropVariety>>? _loadInProgress;
 
+  Future<List<CropVariety>> getGenericVarieties({
+    required String lineCode,
+    required int region,
+  }) async {
+    final normalizedLineCode = _normalizeLineCode(lineCode);
+    final expectedPrefix = switch (normalizedLineCode) {
+      'RC' => 'RICE',
+      'CR' => 'CORN',
+      _ => null,
+    };
+    if (expectedPrefix == null || region < 1 || region > 13) {
+      return const <CropVariety>[];
+    }
+
+    final grouped = <String, List<CropVariety>>{};
+    for (final variety in await _loadVarieties()) {
+      if (_normalizeLineCode(variety.lineCode) != normalizedLineCode ||
+          variety.region != region) {
+        continue;
+      }
+      final nameKey = _normalizeGenericVarietyName(variety.varietyName);
+      if (!RegExp('^$expectedPrefix[1-9][0-9]*DAYS\$').hasMatch(nameKey)) {
+        continue;
+      }
+      grouped.putIfAbsent(nameKey, () => <CropVariety>[]).add(variety);
+    }
+
+    final choices = <CropVariety>[];
+    for (final entry in grouped.entries) {
+      final signatures = <({int varietyId, String growthStage})>{};
+      var hasInvalidGroup = false;
+      for (final variety in entry.value) {
+        final sourceStage = variety.growthStage;
+        if (sourceStage == null) {
+          hasInvalidGroup = true;
+          break;
+        }
+        final normalizedStage = _normalizeGrowthStage(sourceStage);
+        if (!RegExp(r'^days[1-9][0-9]*$').hasMatch(normalizedStage)) {
+          hasInvalidGroup = true;
+          break;
+        }
+        signatures.add((
+          varietyId: variety.varietyId,
+          growthStage: normalizedStage,
+        ));
+      }
+      if (hasInvalidGroup || signatures.length != 1) continue;
+      final signature = signatures.single;
+      choices.add(entry.value.firstWhere(
+        (variety) =>
+            variety.varietyId == signature.varietyId &&
+            variety.growthStage != null &&
+            _normalizeGrowthStage(variety.growthStage!) ==
+                signature.growthStage,
+      ));
+    }
+
+    choices.sort((left, right) {
+      final leftKey = _normalizeGenericVarietyName(left.varietyName);
+      final rightKey = _normalizeGenericVarietyName(right.varietyName);
+      final dayComparison =
+          _genericNameDays(leftKey).compareTo(_genericNameDays(rightKey));
+      if (dayComparison != 0) return dayComparison;
+      final nameComparison = leftKey.compareTo(rightKey);
+      return nameComparison != 0
+          ? nameComparison
+          : left.varietyId.compareTo(right.varietyId);
+    });
+    return List<CropVariety>.unmodifiable(choices);
+  }
+
+  Future<CropVariety?> findGenericVariety({
+    required String lineCode,
+    required int region,
+    required String varietyName,
+  }) async {
+    final nameKey = _normalizeGenericVarietyName(varietyName);
+    if (nameKey.isEmpty) return null;
+    for (final choice in await getGenericVarieties(
+      lineCode: lineCode,
+      region: region,
+    )) {
+      if (_normalizeGenericVarietyName(choice.varietyName) == nameKey) {
+        return choice;
+      }
+    }
+    return null;
+  }
+
   /// Returns the selectable growth stages available for [lineCode] and
   /// [region], ordered by their numeric day value.
   ///
@@ -211,4 +301,11 @@ final class CropVarietyRepository {
 
   static String _normalizeVarietyName(String value) =>
       value.trim().toLowerCase();
+
+  static String _normalizeGenericVarietyName(String value) =>
+      value.replaceAll(RegExp(r'\s+'), '').toUpperCase();
+
+  static int _genericNameDays(String normalizedName) => int.parse(
+        RegExp(r'[1-9][0-9]*').firstMatch(normalizedName)!.group(0)!,
+      );
 }
