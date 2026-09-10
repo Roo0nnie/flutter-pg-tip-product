@@ -2,11 +2,14 @@
 
 Offline Flutter lookups for Philippine crop varieties using the PCIC/PABS reference data bundled with the package.
 
-The package filters varieties using a crop line code, exact region, and growth stage. The farmer then selects a variety name from that list, and the returned `CropVariety.varietyId` is the value a consuming application can place in its on-premises PABS payload.
+For generic rice and corn options, the package filters by crop line code and exact region before resolving the selected generic name to its source variety ID and growth stage. The existing stage-first methods remain available for actual named varieties and HV-capable consumers. The returned `CropVariety.varietyId` is the value a consuming application can place in its on-premises PABS payload.
 
 ## Features
 
 - Works offline with a bundled JSON asset
+- Lists generic rice and corn choices by line code and exact region
+- Resolves a generic variety name without requiring growth stage as an input
+- Omits unresolved generic choices when source IDs or growth stages conflict
 - Filters by exact region and normalized line code and growth stage
 - Discovers the available growth stages for a line code and region
 - Resolves the selected variety name to its source variety ID
@@ -17,12 +20,9 @@ The package filters varieties using a crop line code, exact region, and growth s
 
 ## Installation
 
-Until the package is published, use a local path dependency:
-
 ```yaml
 dependencies:
-  ph_crop_varieties:
-    path: ../flutter-pg-crop-varieties
+  ph_crop_varieties: ^0.3.0
 ```
 
 Then import its public library:
@@ -36,25 +36,62 @@ import 'package:ph_crop_varieties/ph_crop_varieties.dart';
 ```dart
 final repository = CropVarietyRepository();
 
-final growthStages = await repository.getGrowthStages(
+final choices = await repository.getGenericVarieties(
   lineCode: 'CR',
   region: 1,
-); // [days100, days110, days120, days130]
+);
+
+final selected = await repository.findGenericVariety(
+  lineCode: 'CR',
+  region: 1,
+  varietyName: 'CORN 150 DAYS',
+);
+
+final varietyIdForPabs = selected?.varietyId; // 421
+final sourceGrowthStage = selected?.growthStage; // days130
+```
+
+The generic APIs have these signatures:
+
+```dart
+Future<List<CropVariety>> getGenericVarieties({
+  required String lineCode,
+  required int region,
+});
+
+Future<CropVariety?> findGenericVariety({
+  required String lineCode,
+  required int region,
+  required String varietyName,
+});
+```
+
+`getGenericVarieties` recognizes line-specific generic patterns: `RICE <N> DAYS` for `RC` and `CORN <N> DAYS` for `CR`. Matching ignores whitespace and letter case, so compact source names such as `RICE135DAYS` remain selectable. Results use only the requested exact region; choices are never borrowed from another region. Each returned choice has one resolvable source ID and valid `daysN` growth stage. A generic name is omitted when its source records disagree on ID or stage, and `findGenericVariety` returns `null` when the requested choice is unavailable.
+
+For example, `CORN 150 DAYS` in Region 1 resolves to variety ID `421` and source growth stage `days130`.
+
+## Stage-first lookup for actual varieties
+
+The existing stage-first methods are unchanged. Use them for actual named varieties and for line codes such as `HV`, which intentionally have no generic-name flow:
+
+```dart
+final growthStages = await repository.getGrowthStages(
+  lineCode: 'HV',
+  region: 1,
+);
 
 final varieties = await repository.getVarieties(
-  lineCode: 'CR',
+  lineCode: 'HV',
   region: 1,
-  growthStage: 'days120',
+  growthStage: growthStages.first,
 );
 
 final selected = await repository.findVariety(
-  lineCode: 'CR',
+  lineCode: 'HV',
   region: 1,
-  growthStage: 'days120',
-  varietyName: 'PSB Cn-01 (USMARC 104)',
+  growthStage: growthStages.first,
+  varietyName: varieties.first.varietyName,
 );
-
-final varietyIdForPabs = selected?.varietyId; // 406
 ```
 
 `getGrowthStages` returns an immutable list in numeric day order. `getVarieties` returns an immutable, alphabetically sorted list. Both return an empty list when there are no matching records. `findVariety` returns `null` when the selected name is absent.

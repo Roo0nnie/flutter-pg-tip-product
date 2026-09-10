@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.0
+
+- Added `getGenericVarieties` and `findGenericVariety` for generic rice and corn names within an exact region.
+- Omitted ambiguous generic name groups instead of choosing an arbitrary source ID or growth stage.
+- Corrected conflicting `RICE135DAYS` source rows while retaining the approved regional mappings.
+- Kept the stage-first `getGrowthStages`, `getVarieties`, and `findVariety` methods unchanged for actual varieties and HV-capable consumers.
+
 ## 0.2.0
 
 - Added `getGrowthStages` for discovering valid stages by line code and exact region.

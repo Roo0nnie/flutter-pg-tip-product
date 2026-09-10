@@ -10598,13 +10598,6 @@
         "Region": 3
     },
     {
-        "varietyID": 427,
-        "lineCode": "RC",
-        "varietyName": "RICE135DAYS",
-        "growthStage": "days135",
-        "Region": 3
-    },
-    {
         "varietyID": 428,
         "lineCode": "HV",
         "varietyName": "LANZONES",
@@ -14375,13 +14368,6 @@
         "lineCode": "HV",
         "varietyName": "TURNIPS",
         "growthStage": "days120",
-        "Region": 4
-    },
-    {
-        "varietyID": 506,
-        "lineCode": "RC",
-        "varietyName": "RICE135DAYS",
-        "growthStage": "days135",
         "Region": 4
     },
     {
@@ -19047,13 +19033,6 @@
         "Region": 5
     },
     {
-        "varietyID": 575,
-        "lineCode": "RC",
-        "varietyName": "RICE135DAYS",
-        "growthStage": "days135",
-        "Region": 5
-    },
-    {
         "varietyID": 576,
         "lineCode": "HV",
         "varietyName": "MUSTARD GREEN (MUSTASA)",
@@ -22372,13 +22351,6 @@
         "Region": 6
     },
     {
-        "varietyID": 430,
-        "lineCode": "RC",
-        "varietyName": "RICE135DAYS",
-        "growthStage": "days135",
-        "Region": 6
-    },
-    {
         "varietyID": 431,
         "lineCode": "HV",
         "varietyName": "CAULIFLOWER",
@@ -25481,13 +25453,6 @@
     },
     {
         "varietyID": 426,
-        "lineCode": "RC",
-        "varietyName": "RICE135DAYS",
-        "growthStage": "days135",
-        "Region": 7
-    },
-    {
-        "varietyID": 427,
         "lineCode": "RC",
         "varietyName": "RICE135DAYS",
         "growthStage": "days135",
@@ -36099,13 +36064,6 @@
         "Region": 9
     },
     {
-        "varietyID": 449,
-        "lineCode": "RC",
-        "varietyName": "RICE135DAYS",
-        "growthStage": "days135",
-        "Region": 9
-    },
-    {
         "varietyID": 450,
         "lineCode": "HV",
         "varietyName": "CAULIFLOWER",
@@ -39788,13 +39746,6 @@
         "Region": 1
     },
     {
-        "varietyID": 500,
-        "lineCode": "RC",
-        "varietyName": "RICE135DAYS",
-        "growthStage": "days135",
-        "Region": 1
-    },
-    {
         "varietyID": 501,
         "lineCode": "HV",
         "varietyName": "MUSHROOM",
@@ -43114,13 +43065,6 @@
     },
     {
         "varietyID": 438,
-        "lineCode": "RC",
-        "varietyName": "RICE135DAYS",
-        "growthStage": "days135",
-        "Region": 11
-    },
-    {
-        "varietyID": 439,
         "lineCode": "RC",
         "varietyName": "RICE135DAYS",
         "growthStage": "days135",
@@ -51591,13 +51535,6 @@
     },
     {
         "varietyID": 428,
-        "lineCode": "RC",
-        "varietyName": "RICE135DAYS",
-        "growthStage": "days135",
-        "Region": 13
-    },
-    {
-        "varietyID": 429,
         "lineCode": "RC",
         "varietyName": "RICE135DAYS",
         "growthStage": "days135",

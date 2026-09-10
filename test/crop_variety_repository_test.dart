@@ -602,6 +602,73 @@ void main() {
   });
 
   group('bundled production data', () {
+    test('resolves the approved generic regional mappings', () async {
+      final repository = CropVarietyRepository();
+
+      final corn150 = await repository.findGenericVariety(
+        lineCode: 'CR',
+        region: 1,
+        varietyName: 'CORN150DAYS',
+      );
+      final rice100 = await repository.findGenericVariety(
+        lineCode: 'RC',
+        region: 3,
+        varietyName: 'RICE 100 DAYS',
+      );
+      final rice135Region1 = await repository.findGenericVariety(
+        lineCode: 'RC',
+        region: 1,
+        varietyName: 'RICE135DAYS',
+      );
+      final rice135Region5 = await repository.findGenericVariety(
+        lineCode: 'RC',
+        region: 5,
+        varietyName: 'RICE135DAYS',
+      );
+
+      expect((corn150?.varietyId, corn150?.growthStage), (421, 'days130'));
+      expect((rice100?.varietyId, rice100?.growthStage), (414, 'days100'));
+      expect(rice135Region1?.varietyId, 487);
+      expect(rice135Region5?.varietyId, 572);
+    });
+
+    test('does not borrow generic choices from another region', () async {
+      final repository = CropVarietyRepository();
+
+      expect(
+        await repository.findGenericVariety(
+          lineCode: 'CR',
+          region: 3,
+          varietyName: 'CORN 150 DAYS',
+        ),
+        isNull,
+      );
+      expect(
+        await repository.getGenericVarieties(lineCode: 'CR', region: 8),
+        isEmpty,
+      );
+      expect(
+        await repository.getGenericVarieties(lineCode: 'RC', region: 10),
+        isEmpty,
+      );
+    });
+
+    test('generic choices exclude non-generic and days114 source records',
+        () async {
+      final repository = CropVarietyRepository();
+      final choices = await repository.getGenericVarieties(
+        lineCode: 'RC',
+        region: 5,
+      );
+
+      expect(choices, isNotEmpty);
+      expect(
+        choices.any((item) => item.varietyName.toUpperCase().contains('NSIC')),
+        isFalse,
+      );
+      expect(choices.any((item) => item.growthStage == 'days114'), isFalse);
+    });
+
     test('discovers no growth stages for Region 10', () async {
       final repository = CropVarietyRepository();
 
