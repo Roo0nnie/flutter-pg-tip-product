@@ -1,0 +1,3233 @@
+[
+  {
+    "region": 1,
+    "tippProductId": 1,
+    "productCode": "P15",
+    "productDesc": "Plan 15",
+    "amountCover": 15000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 1,
+    "tippProductId": 2,
+    "productCode": "P20",
+    "productDesc": "Plan 20",
+    "amountCover": 20000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 1,
+    "tippProductId": 3,
+    "productCode": "P25",
+    "productDesc": "Plan 25",
+    "amountCover": 25000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 1,
+    "tippProductId": 4,
+    "productCode": "P30",
+    "productDesc": "Plan 30",
+    "amountCover": 30000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 1,
+    "tippProductId": 5,
+    "productCode": "P35",
+    "productDesc": "Plan 35",
+    "amountCover": 35000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 1,
+    "tippProductId": 6,
+    "productCode": "P40",
+    "productDesc": "Plan 40",
+    "amountCover": 40000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 1,
+    "tippProductId": 7,
+    "productCode": "P45",
+    "productDesc": "Plan 45",
+    "amountCover": 45000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 1,
+    "tippProductId": 8,
+    "productCode": "P50",
+    "productDesc": "Plan 50",
+    "amountCover": 50000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 1,
+    "tippProductId": 17,
+    "productCode": "Family",
+    "productDesc": "Family Package",
+    "amountCover": 50000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 1,
+    "tippProductId": 19,
+    "productCode": "Px100",
+    "productDesc": "Plan 100",
+    "amountCover": 100000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 1,
+    "tippProductId": 9,
+    "productCode": "PHP 15T",
+    "productDesc": "PHP 15T",
+    "amountCover": 15000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 1,
+    "tippProductId": 10,
+    "productCode": "PHP 20T",
+    "productDesc": "PHP 20T",
+    "amountCover": 20000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 1,
+    "tippProductId": 11,
+    "productCode": "PHP 25T",
+    "productDesc": "PHP 25T",
+    "amountCover": 25000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 1,
+    "tippProductId": 12,
+    "productCode": "PHP 30T",
+    "productDesc": "PHP 30T",
+    "amountCover": 30000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 1,
+    "tippProductId": 13,
+    "productCode": "PHP 35T",
+    "productDesc": "PHP 35T",
+    "amountCover": 35000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 1,
+    "tippProductId": 14,
+    "productCode": "PHP 40T",
+    "productDesc": "PHP 40T",
+    "amountCover": 40000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 1,
+    "tippProductId": 15,
+    "productCode": "PHP 45T",
+    "productDesc": "PHP 45T",
+    "amountCover": 45000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 1,
+    "tippProductId": 16,
+    "productCode": "PHP 50T",
+    "productDesc": "PHP 50T",
+    "amountCover": 50000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 1,
+    "tippProductId": 18,
+    "productCode": "PHP 10T",
+    "productDesc": "PHP 10T",
+    "amountCover": 10000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 1,
+    "tippProductId": 21,
+    "productCode": "PHP x100T",
+    "productDesc": "PHP 100T",
+    "amountCover": 100000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 1,
+    "tippProductId": 22,
+    "productCode": "PF-EL",
+    "productDesc": "EMERGENCY LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 1,
+    "tippProductId": 23,
+    "productCode": "PF-FL",
+    "productDesc": "FLEXI LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 1,
+    "tippProductId": 24,
+    "productCode": "PF-MFL",
+    "productDesc": "MICROFINANCE LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 1,
+    "tippProductId": 25,
+    "productCode": "PF-CL",
+    "productDesc": "CALAMITY LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 1,
+    "tippProductId": 26,
+    "productCode": "PF-HIPL",
+    "productDesc": "HIPL LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 1,
+    "tippProductId": 27,
+    "productCode": "PF-OTL",
+    "productDesc": "ONE TIME LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 1,
+    "tippProductId": 28,
+    "productCode": "PF-NBCA",
+    "productDesc": "NBCA",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 2,
+    "tippProductId": 1,
+    "productCode": "P15",
+    "productDesc": "Plan 15",
+    "amountCover": 15000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 2,
+    "tippProductId": 2,
+    "productCode": "P20",
+    "productDesc": "Plan 20",
+    "amountCover": 20000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 2,
+    "tippProductId": 3,
+    "productCode": "P25",
+    "productDesc": "Plan 25",
+    "amountCover": 25000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 2,
+    "tippProductId": 4,
+    "productCode": "P30",
+    "productDesc": "Plan 30",
+    "amountCover": 30000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 2,
+    "tippProductId": 5,
+    "productCode": "P35",
+    "productDesc": "Plan 35",
+    "amountCover": 35000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 2,
+    "tippProductId": 6,
+    "productCode": "P40",
+    "productDesc": "Plan 40",
+    "amountCover": 40000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 2,
+    "tippProductId": 7,
+    "productCode": "P45",
+    "productDesc": "Plan 45",
+    "amountCover": 45000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 2,
+    "tippProductId": 8,
+    "productCode": "P50",
+    "productDesc": "Plan 50",
+    "amountCover": 50000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 2,
+    "tippProductId": 17,
+    "productCode": "Family",
+    "productDesc": "Family Package",
+    "amountCover": 50000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 2,
+    "tippProductId": 21,
+    "productCode": "Px100",
+    "productDesc": "Plan 100",
+    "amountCover": 100000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 2,
+    "tippProductId": 9,
+    "productCode": "PHP 15T",
+    "productDesc": "PHP 15T",
+    "amountCover": 15000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 2,
+    "tippProductId": 10,
+    "productCode": "PHP 20T",
+    "productDesc": "PHP 20T",
+    "amountCover": 20000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 2,
+    "tippProductId": 11,
+    "productCode": "PHP 25T",
+    "productDesc": "PHP 25T",
+    "amountCover": 25000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 2,
+    "tippProductId": 12,
+    "productCode": "PHP 30T",
+    "productDesc": "PHP 30T",
+    "amountCover": 30000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 2,
+    "tippProductId": 13,
+    "productCode": "PHP 35T",
+    "productDesc": "PHP 35T",
+    "amountCover": 35000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 2,
+    "tippProductId": 14,
+    "productCode": "PHP 40T",
+    "productDesc": "PHP 40T",
+    "amountCover": 40000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 2,
+    "tippProductId": 15,
+    "productCode": "PHP 45T",
+    "productDesc": "PHP 45T",
+    "amountCover": 45000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 2,
+    "tippProductId": 16,
+    "productCode": "PHP 50T",
+    "productDesc": "PHP 50T",
+    "amountCover": 50000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 2,
+    "tippProductId": 18,
+    "productCode": "PHP 10T",
+    "productDesc": "PHP 10T",
+    "amountCover": 10000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 2,
+    "tippProductId": 22,
+    "productCode": "PHP x100T",
+    "productDesc": "PHP 100T",
+    "amountCover": 100000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 2,
+    "tippProductId": 23,
+    "productCode": "PF-EL",
+    "productDesc": "EMERGENCY LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 2,
+    "tippProductId": 24,
+    "productCode": "PF-FL",
+    "productDesc": "FLEXI LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 2,
+    "tippProductId": 25,
+    "productCode": "PF-MFL",
+    "productDesc": "MICROFINANCE LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 2,
+    "tippProductId": 26,
+    "productCode": "PF-CL",
+    "productDesc": "CALAMITY LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 2,
+    "tippProductId": 27,
+    "productCode": "PF-HIPL",
+    "productDesc": "HIPL LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 2,
+    "tippProductId": 28,
+    "productCode": "PF-OTL",
+    "productDesc": "ONE TIME LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 2,
+    "tippProductId": 29,
+    "productCode": "PF-NBCA",
+    "productDesc": "NBCA",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 3,
+    "tippProductId": 1,
+    "productCode": "P15",
+    "productDesc": "Plan 15",
+    "amountCover": 15000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 3,
+    "tippProductId": 2,
+    "productCode": "P20",
+    "productDesc": "Plan 20",
+    "amountCover": 20000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 3,
+    "tippProductId": 3,
+    "productCode": "P25",
+    "productDesc": "Plan 25",
+    "amountCover": 25000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 3,
+    "tippProductId": 4,
+    "productCode": "P30",
+    "productDesc": "Plan 30",
+    "amountCover": 30000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 3,
+    "tippProductId": 5,
+    "productCode": "P35",
+    "productDesc": "Plan 35",
+    "amountCover": 35000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 3,
+    "tippProductId": 6,
+    "productCode": "P40",
+    "productDesc": "Plan 40",
+    "amountCover": 40000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 3,
+    "tippProductId": 7,
+    "productCode": "P45",
+    "productDesc": "Plan 45",
+    "amountCover": 45000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 3,
+    "tippProductId": 8,
+    "productCode": "P50",
+    "productDesc": "Plan 50",
+    "amountCover": 50000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 3,
+    "tippProductId": 18,
+    "productCode": "Px100",
+    "productDesc": "Plan 100",
+    "amountCover": 100000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 3,
+    "tippProductId": 9,
+    "productCode": "PHP 15T",
+    "productDesc": "PHP 15T",
+    "amountCover": 15000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 3,
+    "tippProductId": 10,
+    "productCode": "PHP 20T",
+    "productDesc": "PHP 20T",
+    "amountCover": 20000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 3,
+    "tippProductId": 11,
+    "productCode": "PHP 25T",
+    "productDesc": "PHP 25T",
+    "amountCover": 25000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 3,
+    "tippProductId": 12,
+    "productCode": "PHP 30T",
+    "productDesc": "PHP 30T",
+    "amountCover": 30000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 3,
+    "tippProductId": 13,
+    "productCode": "PHP 35T",
+    "productDesc": "PHP 35T",
+    "amountCover": 35000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 3,
+    "tippProductId": 14,
+    "productCode": "PHP 40T",
+    "productDesc": "PHP 40T",
+    "amountCover": 40000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 3,
+    "tippProductId": 15,
+    "productCode": "PHP 45T",
+    "productDesc": "PHP 45T",
+    "amountCover": 45000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 3,
+    "tippProductId": 16,
+    "productCode": "PHP 50T",
+    "productDesc": "PHP 50T",
+    "amountCover": 50000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 3,
+    "tippProductId": 17,
+    "productCode": "PHP 10T",
+    "productDesc": "PHP 10T",
+    "amountCover": 10000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 3,
+    "tippProductId": 19,
+    "productCode": "PHP x100T",
+    "productDesc": "PHP 100T",
+    "amountCover": 100000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 3,
+    "tippProductId": 22,
+    "productCode": "PF-EL",
+    "productDesc": "EMERGENCY LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 3,
+    "tippProductId": 23,
+    "productCode": "PF-FL",
+    "productDesc": "FLEXI LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 3,
+    "tippProductId": 24,
+    "productCode": "PF-MFL",
+    "productDesc": "MICROFINANCE LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 3,
+    "tippProductId": 25,
+    "productCode": "PF-CL",
+    "productDesc": "CALAMITY LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 3,
+    "tippProductId": 26,
+    "productCode": "PF-HIPL",
+    "productDesc": "HIPL LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 3,
+    "tippProductId": 27,
+    "productCode": "PF-OTL",
+    "productDesc": "ONE TIME LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 3,
+    "tippProductId": 28,
+    "productCode": "PF-NBCA",
+    "productDesc": "NBCA",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 4,
+    "tippProductId": 1,
+    "productCode": "P15",
+    "productDesc": "Plan 15",
+    "amountCover": 15000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 4,
+    "tippProductId": 2,
+    "productCode": "P20",
+    "productDesc": "Plan 20",
+    "amountCover": 20000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 4,
+    "tippProductId": 3,
+    "productCode": "P25",
+    "productDesc": "Plan 25",
+    "amountCover": 25000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 4,
+    "tippProductId": 4,
+    "productCode": "P30",
+    "productDesc": "Plan 30",
+    "amountCover": 30000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 4,
+    "tippProductId": 5,
+    "productCode": "P35",
+    "productDesc": "Plan 35",
+    "amountCover": 35000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 4,
+    "tippProductId": 6,
+    "productCode": "P40",
+    "productDesc": "Plan 40",
+    "amountCover": 40000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 4,
+    "tippProductId": 7,
+    "productCode": "P45",
+    "productDesc": "Plan 45",
+    "amountCover": 45000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 4,
+    "tippProductId": 8,
+    "productCode": "P50",
+    "productDesc": "Plan 50",
+    "amountCover": 50000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 4,
+    "tippProductId": 17,
+    "productCode": "Family",
+    "productDesc": "Family Package",
+    "amountCover": 50000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 4,
+    "tippProductId": 19,
+    "productCode": "Px100",
+    "productDesc": "Plan 100",
+    "amountCover": 100000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 4,
+    "tippProductId": 9,
+    "productCode": "PHP 15T",
+    "productDesc": "PHP 15T",
+    "amountCover": 15000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 4,
+    "tippProductId": 10,
+    "productCode": "PHP 20T",
+    "productDesc": "PHP 20T",
+    "amountCover": 20000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 4,
+    "tippProductId": 11,
+    "productCode": "PHP 25T",
+    "productDesc": "PHP 25T",
+    "amountCover": 25000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 4,
+    "tippProductId": 12,
+    "productCode": "PHP 30T",
+    "productDesc": "PHP 30T",
+    "amountCover": 30000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 4,
+    "tippProductId": 13,
+    "productCode": "PHP 35T",
+    "productDesc": "PHP 35T",
+    "amountCover": 35000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 4,
+    "tippProductId": 14,
+    "productCode": "PHP 40T",
+    "productDesc": "PHP 40T",
+    "amountCover": 40000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 4,
+    "tippProductId": 15,
+    "productCode": "PHP 45T",
+    "productDesc": "PHP 45T",
+    "amountCover": 45000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 4,
+    "tippProductId": 16,
+    "productCode": "PHP 50T",
+    "productDesc": "PHP 50T",
+    "amountCover": 50000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 4,
+    "tippProductId": 18,
+    "productCode": "PHP 10T",
+    "productDesc": "PHP 10T",
+    "amountCover": 10000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 4,
+    "tippProductId": 20,
+    "productCode": "PHP x100T",
+    "productDesc": "PHP 100T",
+    "amountCover": 100000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 4,
+    "tippProductId": 21,
+    "productCode": "PF-EL",
+    "productDesc": "EMERGENCY LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 4,
+    "tippProductId": 22,
+    "productCode": "PF-FL",
+    "productDesc": "FLEXI LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 4,
+    "tippProductId": 23,
+    "productCode": "PF-MFL",
+    "productDesc": "MICROFINANCE LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 4,
+    "tippProductId": 24,
+    "productCode": "PF-CL",
+    "productDesc": "CALAMITY LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 4,
+    "tippProductId": 25,
+    "productCode": "PF-HIPL",
+    "productDesc": "HIPL LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 4,
+    "tippProductId": 26,
+    "productCode": "PF-OTL",
+    "productDesc": "ONE TIME LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 4,
+    "tippProductId": 27,
+    "productCode": "PF-NBCA",
+    "productDesc": "NBCA",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 5,
+    "tippProductId": 1,
+    "productCode": "P15",
+    "productDesc": "Plan 15",
+    "amountCover": 15000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 5,
+    "tippProductId": 2,
+    "productCode": "P20",
+    "productDesc": "Plan 20",
+    "amountCover": 20000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 5,
+    "tippProductId": 3,
+    "productCode": "P25",
+    "productDesc": "Plan 25",
+    "amountCover": 25000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 5,
+    "tippProductId": 4,
+    "productCode": "P30",
+    "productDesc": "Plan 30",
+    "amountCover": 30000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 5,
+    "tippProductId": 5,
+    "productCode": "P35",
+    "productDesc": "Plan 35",
+    "amountCover": 35000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 5,
+    "tippProductId": 6,
+    "productCode": "P40",
+    "productDesc": "Plan 40",
+    "amountCover": 40000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 5,
+    "tippProductId": 7,
+    "productCode": "P45",
+    "productDesc": "Plan 45",
+    "amountCover": 45000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 5,
+    "tippProductId": 8,
+    "productCode": "P50",
+    "productDesc": "Plan 50",
+    "amountCover": 50000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 5,
+    "tippProductId": 17,
+    "productCode": "Family",
+    "productDesc": "Family Package",
+    "amountCover": 50000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 5,
+    "tippProductId": 19,
+    "productCode": "Px100",
+    "productDesc": "Plan 100",
+    "amountCover": 100000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 5,
+    "tippProductId": 9,
+    "productCode": "PHP 15T",
+    "productDesc": "PHP 15T",
+    "amountCover": 15000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 5,
+    "tippProductId": 10,
+    "productCode": "PHP 20T",
+    "productDesc": "PHP 20T",
+    "amountCover": 20000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 5,
+    "tippProductId": 11,
+    "productCode": "PHP 25T",
+    "productDesc": "PHP 25T",
+    "amountCover": 25000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 5,
+    "tippProductId": 12,
+    "productCode": "PHP 30T",
+    "productDesc": "PHP 30T",
+    "amountCover": 30000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 5,
+    "tippProductId": 13,
+    "productCode": "PHP 35T",
+    "productDesc": "PHP 35T",
+    "amountCover": 35000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 5,
+    "tippProductId": 14,
+    "productCode": "PHP 40T",
+    "productDesc": "PHP 40T",
+    "amountCover": 40000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 5,
+    "tippProductId": 15,
+    "productCode": "PHP 45T",
+    "productDesc": "PHP 45T",
+    "amountCover": 45000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 5,
+    "tippProductId": 16,
+    "productCode": "PHP 50T",
+    "productDesc": "PHP 50T",
+    "amountCover": 50000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 5,
+    "tippProductId": 18,
+    "productCode": "PHP 10T",
+    "productDesc": "PHP 10T",
+    "amountCover": 10000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 5,
+    "tippProductId": 20,
+    "productCode": "PHP x100T",
+    "productDesc": "PHP 100T",
+    "amountCover": 100000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 5,
+    "tippProductId": 21,
+    "productCode": "PF-EL",
+    "productDesc": "EMERGENCY LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 5,
+    "tippProductId": 22,
+    "productCode": "PF-FL",
+    "productDesc": "FLEXI LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 5,
+    "tippProductId": 23,
+    "productCode": "PF-MFL",
+    "productDesc": "MICROFINANCE LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 5,
+    "tippProductId": 24,
+    "productCode": "PF-CL",
+    "productDesc": "CALAMITY LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 5,
+    "tippProductId": 25,
+    "productCode": "PF-HIPL",
+    "productDesc": "HIPL LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 5,
+    "tippProductId": 26,
+    "productCode": "PF-OTL",
+    "productDesc": "ONE TIME LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 5,
+    "tippProductId": 27,
+    "productCode": "PF-NBCA",
+    "productDesc": "NBCA",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 6,
+    "tippProductId": 1,
+    "productCode": "P15",
+    "productDesc": "Plan 15",
+    "amountCover": 15000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 6,
+    "tippProductId": 2,
+    "productCode": "P20",
+    "productDesc": "Plan 20",
+    "amountCover": 20000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 6,
+    "tippProductId": 3,
+    "productCode": "P25",
+    "productDesc": "Plan 25",
+    "amountCover": 25000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 6,
+    "tippProductId": 4,
+    "productCode": "P30",
+    "productDesc": "Plan 30",
+    "amountCover": 30000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 6,
+    "tippProductId": 5,
+    "productCode": "P35",
+    "productDesc": "Plan 35",
+    "amountCover": 35000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 6,
+    "tippProductId": 6,
+    "productCode": "P40",
+    "productDesc": "Plan 40",
+    "amountCover": 40000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 6,
+    "tippProductId": 7,
+    "productCode": "P45",
+    "productDesc": "Plan 45",
+    "amountCover": 45000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 6,
+    "tippProductId": 8,
+    "productCode": "P50",
+    "productDesc": "Plan 50",
+    "amountCover": 50000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 6,
+    "tippProductId": 17,
+    "productCode": "Family",
+    "productDesc": "Family Package",
+    "amountCover": 50000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 6,
+    "tippProductId": 20,
+    "productCode": "Px100",
+    "productDesc": "Plan 100",
+    "amountCover": 100000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 6,
+    "tippProductId": 9,
+    "productCode": "PHP 15T",
+    "productDesc": "PHP 15T",
+    "amountCover": 15000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 6,
+    "tippProductId": 10,
+    "productCode": "PHP 20T",
+    "productDesc": "PHP 20T",
+    "amountCover": 20000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 6,
+    "tippProductId": 11,
+    "productCode": "PHP 25T",
+    "productDesc": "PHP 25T",
+    "amountCover": 25000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 6,
+    "tippProductId": 12,
+    "productCode": "PHP 30T",
+    "productDesc": "PHP 30T",
+    "amountCover": 30000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 6,
+    "tippProductId": 13,
+    "productCode": "PHP 35T",
+    "productDesc": "PHP 35T",
+    "amountCover": 35000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 6,
+    "tippProductId": 14,
+    "productCode": "PHP 40T",
+    "productDesc": "PHP 40T",
+    "amountCover": 40000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 6,
+    "tippProductId": 15,
+    "productCode": "PHP 45T",
+    "productDesc": "PHP 45T",
+    "amountCover": 45000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 6,
+    "tippProductId": 16,
+    "productCode": "PHP 50T",
+    "productDesc": "PHP 50T",
+    "amountCover": 50000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 6,
+    "tippProductId": 18,
+    "productCode": "PHP 10T",
+    "productDesc": "PHP 10T",
+    "amountCover": 10000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 6,
+    "tippProductId": 21,
+    "productCode": "PHP x100T",
+    "productDesc": "PHP 100T",
+    "amountCover": 100000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 6,
+    "tippProductId": 22,
+    "productCode": "PF-EL",
+    "productDesc": "EMERGENCY LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 6,
+    "tippProductId": 23,
+    "productCode": "PF-FL",
+    "productDesc": "FLEXI LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 6,
+    "tippProductId": 24,
+    "productCode": "PF-MFL",
+    "productDesc": "MICROFINANCE LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 6,
+    "tippProductId": 25,
+    "productCode": "PF-CL",
+    "productDesc": "CALAMITY LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 6,
+    "tippProductId": 26,
+    "productCode": "PF-HIPL",
+    "productDesc": "HIPL LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 6,
+    "tippProductId": 27,
+    "productCode": "PF-OTL",
+    "productDesc": "ONE TIME LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 6,
+    "tippProductId": 28,
+    "productCode": "PF-NBCA",
+    "productDesc": "NBCA",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 7,
+    "tippProductId": 1,
+    "productCode": "P15",
+    "productDesc": "Plan 15",
+    "amountCover": 15000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 7,
+    "tippProductId": 2,
+    "productCode": "P20",
+    "productDesc": "Plan 20",
+    "amountCover": 20000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 7,
+    "tippProductId": 3,
+    "productCode": "P25",
+    "productDesc": "Plan 25",
+    "amountCover": 25000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 7,
+    "tippProductId": 4,
+    "productCode": "P30",
+    "productDesc": "Plan 30",
+    "amountCover": 30000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 7,
+    "tippProductId": 5,
+    "productCode": "P35",
+    "productDesc": "Plan 35",
+    "amountCover": 35000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 7,
+    "tippProductId": 6,
+    "productCode": "P40",
+    "productDesc": "Plan 40",
+    "amountCover": 40000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 7,
+    "tippProductId": 7,
+    "productCode": "P45",
+    "productDesc": "Plan 45",
+    "amountCover": 45000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 7,
+    "tippProductId": 8,
+    "productCode": "P50",
+    "productDesc": "Plan 50",
+    "amountCover": 50000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 7,
+    "tippProductId": 17,
+    "productCode": "Family",
+    "productDesc": "Family Package",
+    "amountCover": 50000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 7,
+    "tippProductId": 19,
+    "productCode": "Px100",
+    "productDesc": "Plan 100",
+    "amountCover": 100000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 7,
+    "tippProductId": 9,
+    "productCode": "PHP 15T",
+    "productDesc": "PHP 15T",
+    "amountCover": 15000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 7,
+    "tippProductId": 10,
+    "productCode": "PHP 20T",
+    "productDesc": "PHP 20T",
+    "amountCover": 20000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 7,
+    "tippProductId": 11,
+    "productCode": "PHP 25T",
+    "productDesc": "PHP 25T",
+    "amountCover": 25000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 7,
+    "tippProductId": 12,
+    "productCode": "PHP 30T",
+    "productDesc": "PHP 30T",
+    "amountCover": 30000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 7,
+    "tippProductId": 13,
+    "productCode": "PHP 35T",
+    "productDesc": "PHP 35T",
+    "amountCover": 35000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 7,
+    "tippProductId": 14,
+    "productCode": "PHP 40T",
+    "productDesc": "PHP 40T",
+    "amountCover": 40000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 7,
+    "tippProductId": 15,
+    "productCode": "PHP 45T",
+    "productDesc": "PHP 45T",
+    "amountCover": 45000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 7,
+    "tippProductId": 16,
+    "productCode": "PHP 50T",
+    "productDesc": "PHP 50T",
+    "amountCover": 50000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 7,
+    "tippProductId": 18,
+    "productCode": "PHP 10T",
+    "productDesc": "PHP 10T",
+    "amountCover": 10000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 7,
+    "tippProductId": 20,
+    "productCode": "PHP x100T",
+    "productDesc": "PHP 100T",
+    "amountCover": 100000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 7,
+    "tippProductId": 21,
+    "productCode": "PF-EL",
+    "productDesc": "EMERGENCY LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 7,
+    "tippProductId": 22,
+    "productCode": "PF-FL",
+    "productDesc": "FLEXI LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 7,
+    "tippProductId": 23,
+    "productCode": "PF-MFL",
+    "productDesc": "MICROFINANCE LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 7,
+    "tippProductId": 24,
+    "productCode": "PF-CL",
+    "productDesc": "CALAMITY LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 7,
+    "tippProductId": 25,
+    "productCode": "PF-HIPL",
+    "productDesc": "HIPL LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 7,
+    "tippProductId": 28,
+    "productCode": "PF-OTL",
+    "productDesc": "ONE TIME LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 7,
+    "tippProductId": 29,
+    "productCode": "PF-NBCA",
+    "productDesc": "NBCA",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 8,
+    "tippProductId": 1,
+    "productCode": "P15",
+    "productDesc": "Plan 15",
+    "amountCover": 15000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 8,
+    "tippProductId": 2,
+    "productCode": "P20",
+    "productDesc": "Plan 20",
+    "amountCover": 20000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 8,
+    "tippProductId": 3,
+    "productCode": "P25",
+    "productDesc": "Plan 25",
+    "amountCover": 25000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 8,
+    "tippProductId": 4,
+    "productCode": "P30",
+    "productDesc": "Plan 30",
+    "amountCover": 30000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 8,
+    "tippProductId": 5,
+    "productCode": "P35",
+    "productDesc": "Plan 35",
+    "amountCover": 35000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 8,
+    "tippProductId": 6,
+    "productCode": "P40",
+    "productDesc": "Plan 40",
+    "amountCover": 40000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 8,
+    "tippProductId": 7,
+    "productCode": "P45",
+    "productDesc": "Plan 45",
+    "amountCover": 45000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 8,
+    "tippProductId": 8,
+    "productCode": "P50",
+    "productDesc": "Plan 50",
+    "amountCover": 50000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 8,
+    "tippProductId": 17,
+    "productCode": "Family",
+    "productDesc": "Family Package",
+    "amountCover": 50000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 8,
+    "tippProductId": 19,
+    "productCode": "Px100",
+    "productDesc": "Plan 100",
+    "amountCover": 100000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 8,
+    "tippProductId": 9,
+    "productCode": "PHP 15T",
+    "productDesc": "PHP 15T",
+    "amountCover": 15000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 8,
+    "tippProductId": 10,
+    "productCode": "PHP 20T",
+    "productDesc": "PHP 20T",
+    "amountCover": 20000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 8,
+    "tippProductId": 11,
+    "productCode": "PHP 25T",
+    "productDesc": "PHP 25T",
+    "amountCover": 25000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 8,
+    "tippProductId": 12,
+    "productCode": "PHP 30T",
+    "productDesc": "PHP 30T",
+    "amountCover": 30000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 8,
+    "tippProductId": 13,
+    "productCode": "PHP 35T",
+    "productDesc": "PHP 35T",
+    "amountCover": 35000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 8,
+    "tippProductId": 14,
+    "productCode": "PHP 40T",
+    "productDesc": "PHP 40T",
+    "amountCover": 40000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 8,
+    "tippProductId": 15,
+    "productCode": "PHP 45T",
+    "productDesc": "PHP 45T",
+    "amountCover": 45000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 8,
+    "tippProductId": 16,
+    "productCode": "PHP 50T",
+    "productDesc": "PHP 50T",
+    "amountCover": 50000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 8,
+    "tippProductId": 18,
+    "productCode": "PHP 10T",
+    "productDesc": "PHP 10T",
+    "amountCover": 10000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 8,
+    "tippProductId": 20,
+    "productCode": "PHP x100T",
+    "productDesc": "PHP 100T",
+    "amountCover": 100000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 8,
+    "tippProductId": 23,
+    "productCode": "PF-EL",
+    "productDesc": "EMERGENCY LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 8,
+    "tippProductId": 24,
+    "productCode": "PF-FL",
+    "productDesc": "FLEXI LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 8,
+    "tippProductId": 25,
+    "productCode": "PF-MFL",
+    "productDesc": "MICROFINANCE LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 8,
+    "tippProductId": 26,
+    "productCode": "PF-CL",
+    "productDesc": "CALAMITY LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 8,
+    "tippProductId": 27,
+    "productCode": "PF-HIPL",
+    "productDesc": "HIPL LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 8,
+    "tippProductId": 28,
+    "productCode": "PF-OTL",
+    "productDesc": "ONE TIME LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 8,
+    "tippProductId": 29,
+    "productCode": "PF-NBCA",
+    "productDesc": "NBCA",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 9,
+    "tippProductId": 1,
+    "productCode": "P15",
+    "productDesc": "Plan 15",
+    "amountCover": 15000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 9,
+    "tippProductId": 2,
+    "productCode": "P20",
+    "productDesc": "Plan 20",
+    "amountCover": 20000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 9,
+    "tippProductId": 3,
+    "productCode": "P25",
+    "productDesc": "Plan 25",
+    "amountCover": 25000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 9,
+    "tippProductId": 4,
+    "productCode": "P30",
+    "productDesc": "Plan 30",
+    "amountCover": 30000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 9,
+    "tippProductId": 5,
+    "productCode": "P35",
+    "productDesc": "Plan 35",
+    "amountCover": 35000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 9,
+    "tippProductId": 6,
+    "productCode": "P40",
+    "productDesc": "Plan 40",
+    "amountCover": 40000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 9,
+    "tippProductId": 7,
+    "productCode": "P45",
+    "productDesc": "Plan 45",
+    "amountCover": 45000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 9,
+    "tippProductId": 8,
+    "productCode": "P50",
+    "productDesc": "Plan 50",
+    "amountCover": 50000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 9,
+    "tippProductId": 17,
+    "productCode": "Family",
+    "productDesc": "Family Package",
+    "amountCover": 50000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 9,
+    "tippProductId": 19,
+    "productCode": "Px100",
+    "productDesc": "Plan 100",
+    "amountCover": 100000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 9,
+    "tippProductId": 9,
+    "productCode": "PHP 15T",
+    "productDesc": "PHP 15T",
+    "amountCover": 15000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 9,
+    "tippProductId": 10,
+    "productCode": "PHP 20T",
+    "productDesc": "PHP 20T",
+    "amountCover": 20000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 9,
+    "tippProductId": 11,
+    "productCode": "PHP 25T",
+    "productDesc": "PHP 25T",
+    "amountCover": 25000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 9,
+    "tippProductId": 12,
+    "productCode": "PHP 30T",
+    "productDesc": "PHP 30T",
+    "amountCover": 30000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 9,
+    "tippProductId": 13,
+    "productCode": "PHP 35T",
+    "productDesc": "PHP 35T",
+    "amountCover": 35000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 9,
+    "tippProductId": 14,
+    "productCode": "PHP 40T",
+    "productDesc": "PHP 40T",
+    "amountCover": 40000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 9,
+    "tippProductId": 15,
+    "productCode": "PHP 45T",
+    "productDesc": "PHP 45T",
+    "amountCover": 45000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 9,
+    "tippProductId": 16,
+    "productCode": "PHP 50T",
+    "productDesc": "PHP 50T",
+    "amountCover": 50000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 9,
+    "tippProductId": 18,
+    "productCode": "PHP 10T",
+    "productDesc": "PHP 10T",
+    "amountCover": 10000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 9,
+    "tippProductId": 20,
+    "productCode": "PHP x100T",
+    "productDesc": "PHP 100T",
+    "amountCover": 100000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 9,
+    "tippProductId": 24,
+    "productCode": "PHP 80T",
+    "productDesc": "PHP 80T",
+    "amountCover": 80000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 9,
+    "tippProductId": 32,
+    "productCode": "PHP 65T",
+    "productDesc": "PHP 65T",
+    "amountCover": 65000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 9,
+    "tippProductId": 25,
+    "productCode": "PF-EL",
+    "productDesc": "EMERGENCY LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 9,
+    "tippProductId": 26,
+    "productCode": "PF-FL",
+    "productDesc": "FLEXI LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 9,
+    "tippProductId": 27,
+    "productCode": "PF-MFL",
+    "productDesc": "MICROFINANCE LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 9,
+    "tippProductId": 28,
+    "productCode": "PF-CL",
+    "productDesc": "CALAMITY LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 9,
+    "tippProductId": 29,
+    "productCode": "PF-HIPL",
+    "productDesc": "HIPL LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 9,
+    "tippProductId": 30,
+    "productCode": "PF-OTL",
+    "productDesc": "ONE TIME LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 9,
+    "tippProductId": 31,
+    "productCode": "PF-NBCA",
+    "productDesc": "NBCA",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 1,
+    "productCode": "P15",
+    "productDesc": "Plan 15",
+    "amountCover": 15000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 2,
+    "productCode": "P20",
+    "productDesc": "Plan 20",
+    "amountCover": 20000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 3,
+    "productCode": "P25",
+    "productDesc": "Plan 25",
+    "amountCover": 25000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 4,
+    "productCode": "P30",
+    "productDesc": "Plan 30",
+    "amountCover": 30000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 5,
+    "productCode": "P35",
+    "productDesc": "Plan 35",
+    "amountCover": 35000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 6,
+    "productCode": "P40",
+    "productDesc": "Plan 40",
+    "amountCover": 40000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 7,
+    "productCode": "P45",
+    "productDesc": "Plan 45",
+    "amountCover": 45000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 8,
+    "productCode": "P50",
+    "productDesc": "Plan 50",
+    "amountCover": 50000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 17,
+    "productCode": "Family",
+    "productDesc": "Family Package",
+    "amountCover": 50000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 24,
+    "productCode": "P55",
+    "productDesc": "Plan 55",
+    "amountCover": 55000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 25,
+    "productCode": "P60",
+    "productDesc": "Plan 60",
+    "amountCover": 60000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 27,
+    "productCode": "P65",
+    "productDesc": "Plan 65",
+    "amountCover": 65000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 28,
+    "productCode": "P70",
+    "productDesc": "Plan 70",
+    "amountCover": 70000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 29,
+    "productCode": "P75",
+    "productDesc": "Plan 75",
+    "amountCover": 75000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 30,
+    "productCode": "P80",
+    "productDesc": "Plan 80",
+    "amountCover": 80000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 31,
+    "productCode": "P85",
+    "productDesc": "Plan 85",
+    "amountCover": 85000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 32,
+    "productCode": "P90",
+    "productDesc": "Plan 90",
+    "amountCover": 90000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 33,
+    "productCode": "P95",
+    "productDesc": "Plan 95",
+    "amountCover": 95000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 34,
+    "productCode": "P100",
+    "productDesc": "Plan 100",
+    "amountCover": 100000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 9,
+    "productCode": "PHP 15T",
+    "productDesc": "PHP 15T",
+    "amountCover": 15000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 10,
+    "productCode": "PHP 20T",
+    "productDesc": "PHP 20T",
+    "amountCover": 20000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 11,
+    "productCode": "PHP 25T",
+    "productDesc": "PHP 25T",
+    "amountCover": 25000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 12,
+    "productCode": "PHP 30T",
+    "productDesc": "PHP 30T",
+    "amountCover": 30000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 13,
+    "productCode": "PHP 35T",
+    "productDesc": "PHP 35T",
+    "amountCover": 35000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 14,
+    "productCode": "PHP 40T",
+    "productDesc": "PHP 40T",
+    "amountCover": 40000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 15,
+    "productCode": "PHP 45T",
+    "productDesc": "PHP 45T",
+    "amountCover": 45000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 16,
+    "productCode": "PHP 50T",
+    "productDesc": "PHP 50T",
+    "amountCover": 50000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 20,
+    "productCode": "PHP x100T",
+    "productDesc": "PHP 100T",
+    "amountCover": 100000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 42,
+    "productCode": "PHP 80T",
+    "productDesc": "PHP 80T",
+    "amountCover": 80000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 35,
+    "productCode": "PF-EL",
+    "productDesc": "EMERGENCY LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 36,
+    "productCode": "PF-FL",
+    "productDesc": "FLEXI LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 37,
+    "productCode": "PF-MFL",
+    "productDesc": "MICROFINANCE LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 38,
+    "productCode": "PF-CL",
+    "productDesc": "CALAMITY LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 39,
+    "productCode": "PF-HIPL",
+    "productDesc": "HIPL LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 40,
+    "productCode": "PF-OTL",
+    "productDesc": "ONE TIME LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 10,
+    "tippProductId": 41,
+    "productCode": "PF-NBCA",
+    "productDesc": "NBCA",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 11,
+    "tippProductId": 1,
+    "productCode": "P15",
+    "productDesc": "Plan 15",
+    "amountCover": 15000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 11,
+    "tippProductId": 2,
+    "productCode": "P20",
+    "productDesc": "Plan 20",
+    "amountCover": 20000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 11,
+    "tippProductId": 3,
+    "productCode": "P25",
+    "productDesc": "Plan 25",
+    "amountCover": 25000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 11,
+    "tippProductId": 4,
+    "productCode": "P30",
+    "productDesc": "Plan 30",
+    "amountCover": 30000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 11,
+    "tippProductId": 5,
+    "productCode": "P35",
+    "productDesc": "Plan 35",
+    "amountCover": 35000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 11,
+    "tippProductId": 6,
+    "productCode": "P40",
+    "productDesc": "Plan 40",
+    "amountCover": 40000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 11,
+    "tippProductId": 7,
+    "productCode": "P45",
+    "productDesc": "Plan 45",
+    "amountCover": 45000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 11,
+    "tippProductId": 8,
+    "productCode": "P50",
+    "productDesc": "Plan 50",
+    "amountCover": 50000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 11,
+    "tippProductId": 17,
+    "productCode": "Family",
+    "productDesc": "Family Package",
+    "amountCover": 50000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 11,
+    "tippProductId": 20,
+    "productCode": "Px100",
+    "productDesc": "Plan 100",
+    "amountCover": 100000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 11,
+    "tippProductId": 9,
+    "productCode": "PHP 15T",
+    "productDesc": "PHP 15T",
+    "amountCover": 15000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 11,
+    "tippProductId": 10,
+    "productCode": "PHP 20T",
+    "productDesc": "PHP 20T",
+    "amountCover": 20000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 11,
+    "tippProductId": 11,
+    "productCode": "PHP 25T",
+    "productDesc": "PHP 25T",
+    "amountCover": 25000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 11,
+    "tippProductId": 12,
+    "productCode": "PHP 30T",
+    "productDesc": "PHP 30T",
+    "amountCover": 30000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 11,
+    "tippProductId": 13,
+    "productCode": "PHP 35T",
+    "productDesc": "PHP 35T",
+    "amountCover": 35000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 11,
+    "tippProductId": 14,
+    "productCode": "PHP 40T",
+    "productDesc": "PHP 40T",
+    "amountCover": 40000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 11,
+    "tippProductId": 15,
+    "productCode": "PHP 45T",
+    "productDesc": "PHP 45T",
+    "amountCover": 45000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 11,
+    "tippProductId": 16,
+    "productCode": "PHP 50T",
+    "productDesc": "PHP 50T",
+    "amountCover": 50000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 11,
+    "tippProductId": 18,
+    "productCode": "PHP 10T",
+    "productDesc": "PHP 10T",
+    "amountCover": 10000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 11,
+    "tippProductId": 21,
+    "productCode": "PHP x100T",
+    "productDesc": "PHP 100T",
+    "amountCover": 100000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 11,
+    "tippProductId": 22,
+    "productCode": "PF-EL",
+    "productDesc": "EMERGENCY LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 11,
+    "tippProductId": 23,
+    "productCode": "PF-FL",
+    "productDesc": "FLEXI LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 11,
+    "tippProductId": 24,
+    "productCode": "PF-MFL",
+    "productDesc": "MICROFINANCE LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 11,
+    "tippProductId": 25,
+    "productCode": "PF-CL",
+    "productDesc": "CALAMITY LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 11,
+    "tippProductId": 26,
+    "productCode": "PF-HIPL",
+    "productDesc": "HIPL LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 11,
+    "tippProductId": 27,
+    "productCode": "PF-OTL",
+    "productDesc": "ONE TIME LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 11,
+    "tippProductId": 28,
+    "productCode": "PF-NBCA",
+    "productDesc": "NBCA",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 12,
+    "tippProductId": 1,
+    "productCode": "P15",
+    "productDesc": "Plan 15",
+    "amountCover": 15000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 12,
+    "tippProductId": 2,
+    "productCode": "P20",
+    "productDesc": "Plan 20",
+    "amountCover": 20000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 12,
+    "tippProductId": 3,
+    "productCode": "P25",
+    "productDesc": "Plan 25",
+    "amountCover": 25000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 12,
+    "tippProductId": 4,
+    "productCode": "P30",
+    "productDesc": "Plan 30",
+    "amountCover": 30000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 12,
+    "tippProductId": 5,
+    "productCode": "P35",
+    "productDesc": "Plan 35",
+    "amountCover": 35000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 12,
+    "tippProductId": 6,
+    "productCode": "P40",
+    "productDesc": "Plan 40",
+    "amountCover": 40000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 12,
+    "tippProductId": 7,
+    "productCode": "P45",
+    "productDesc": "Plan 45",
+    "amountCover": 45000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 12,
+    "tippProductId": 8,
+    "productCode": "P50",
+    "productDesc": "Plan 50",
+    "amountCover": 50000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 12,
+    "tippProductId": 17,
+    "productCode": "Family",
+    "productDesc": "Family Package",
+    "amountCover": 50000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 12,
+    "tippProductId": 20,
+    "productCode": "Px100",
+    "productDesc": "Plan 100",
+    "amountCover": 100000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 12,
+    "tippProductId": 9,
+    "productCode": "PHP 15T",
+    "productDesc": "PHP 15T",
+    "amountCover": 15000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 12,
+    "tippProductId": 10,
+    "productCode": "PHP 20T",
+    "productDesc": "PHP 20T",
+    "amountCover": 20000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 12,
+    "tippProductId": 11,
+    "productCode": "PHP 25T",
+    "productDesc": "PHP 25T",
+    "amountCover": 25000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 12,
+    "tippProductId": 12,
+    "productCode": "PHP 30T",
+    "productDesc": "PHP 30T",
+    "amountCover": 30000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 12,
+    "tippProductId": 13,
+    "productCode": "PHP 35T",
+    "productDesc": "PHP 35T",
+    "amountCover": 35000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 12,
+    "tippProductId": 14,
+    "productCode": "PHP 40T",
+    "productDesc": "PHP 40T",
+    "amountCover": 40000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 12,
+    "tippProductId": 15,
+    "productCode": "PHP 45T",
+    "productDesc": "PHP 45T",
+    "amountCover": 45000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 12,
+    "tippProductId": 16,
+    "productCode": "PHP 50T",
+    "productDesc": "PHP 50T",
+    "amountCover": 50000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 12,
+    "tippProductId": 19,
+    "productCode": "PHP 10T",
+    "productDesc": "PHP 10T",
+    "amountCover": 10000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 12,
+    "tippProductId": 21,
+    "productCode": "PHP x100T",
+    "productDesc": "PHP 100T",
+    "amountCover": 100000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 12,
+    "tippProductId": 22,
+    "productCode": "PF-EL",
+    "productDesc": "EMERGENCY LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 12,
+    "tippProductId": 23,
+    "productCode": "PF-FL",
+    "productDesc": "FLEXI LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 12,
+    "tippProductId": 24,
+    "productCode": "PF-MFL",
+    "productDesc": "MICROFINANCE LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 12,
+    "tippProductId": 25,
+    "productCode": "PF-CL",
+    "productDesc": "CALAMITY LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 12,
+    "tippProductId": 26,
+    "productCode": "PF-HIPL",
+    "productDesc": "HIPL LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 12,
+    "tippProductId": 27,
+    "productCode": "PF-OTL",
+    "productDesc": "ONE TIME LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 12,
+    "tippProductId": 28,
+    "productCode": "PF-NBCA",
+    "productDesc": "NBCA",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 13,
+    "tippProductId": 1,
+    "productCode": "P15",
+    "productDesc": "Plan 15",
+    "amountCover": 15000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 13,
+    "tippProductId": 2,
+    "productCode": "P20",
+    "productDesc": "Plan 20",
+    "amountCover": 20000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 13,
+    "tippProductId": 3,
+    "productCode": "P25",
+    "productDesc": "Plan 25",
+    "amountCover": 25000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 13,
+    "tippProductId": 4,
+    "productCode": "P30",
+    "productDesc": "Plan 30",
+    "amountCover": 30000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 13,
+    "tippProductId": 5,
+    "productCode": "P35",
+    "productDesc": "Plan 35",
+    "amountCover": 35000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 13,
+    "tippProductId": 6,
+    "productCode": "P40",
+    "productDesc": "Plan 40",
+    "amountCover": 40000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 13,
+    "tippProductId": 7,
+    "productCode": "P45",
+    "productDesc": "Plan 45",
+    "amountCover": 45000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 13,
+    "tippProductId": 8,
+    "productCode": "P50",
+    "productDesc": "Plan 50",
+    "amountCover": 50000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 13,
+    "tippProductId": 17,
+    "productCode": "Family",
+    "productDesc": "Family Package",
+    "amountCover": 50000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 13,
+    "tippProductId": 19,
+    "productCode": "Px100",
+    "productDesc": "Plan 100",
+    "amountCover": 100000,
+    "termType": 1,
+    "isActive": true
+  },
+  {
+    "region": 13,
+    "tippProductId": 9,
+    "productCode": "PHP 15T",
+    "productDesc": "PHP 15T",
+    "amountCover": 15000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 13,
+    "tippProductId": 10,
+    "productCode": "PHP 20T",
+    "productDesc": "PHP 20T",
+    "amountCover": 20000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 13,
+    "tippProductId": 11,
+    "productCode": "PHP 25T",
+    "productDesc": "PHP 25T",
+    "amountCover": 25000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 13,
+    "tippProductId": 12,
+    "productCode": "PHP 30T",
+    "productDesc": "PHP 30T",
+    "amountCover": 30000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 13,
+    "tippProductId": 13,
+    "productCode": "PHP 35T",
+    "productDesc": "PHP 35T",
+    "amountCover": 35000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 13,
+    "tippProductId": 14,
+    "productCode": "PHP 40T",
+    "productDesc": "PHP 40T",
+    "amountCover": 40000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 13,
+    "tippProductId": 15,
+    "productCode": "PHP 45T",
+    "productDesc": "PHP 45T",
+    "amountCover": 45000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 13,
+    "tippProductId": 16,
+    "productCode": "PHP 50T",
+    "productDesc": "PHP 50T",
+    "amountCover": 50000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 13,
+    "tippProductId": 18,
+    "productCode": "PHP 10T",
+    "productDesc": "PHP 10T",
+    "amountCover": 10000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 13,
+    "tippProductId": 20,
+    "productCode": "PHP x100T",
+    "productDesc": "PHP 100T",
+    "amountCover": 100000,
+    "termType": 2,
+    "isActive": true
+  },
+  {
+    "region": 13,
+    "tippProductId": 21,
+    "productCode": "PF-EL",
+    "productDesc": "EMERGENCY LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 13,
+    "tippProductId": 22,
+    "productCode": "PF-FL",
+    "productDesc": "FLEXI LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 13,
+    "tippProductId": 23,
+    "productCode": "PF-MFL",
+    "productDesc": "MICROFINANCE LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 13,
+    "tippProductId": 24,
+    "productCode": "PF-OTL",
+    "productDesc": "ONE TIME LOAN",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  },
+  {
+    "region": 13,
+    "tippProductId": 25,
+    "productCode": "PF-NBCA",
+    "productDesc": "NBCA",
+    "amountCover": null,
+    "termType": 3,
+    "isActive": true
+  }
+]

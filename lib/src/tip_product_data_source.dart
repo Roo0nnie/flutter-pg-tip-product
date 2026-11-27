@@ -1,23 +1,23 @@
 import 'dart:convert';
 
-import 'crop_variety.dart';
-import 'crop_variety_data_exception.dart';
+import 'tip_product.dart';
+import 'tip_product_data_exception.dart';
 
-typedef CropVarietyJsonLoader = Future<String> Function();
+typedef TipProductJsonLoader = Future<String> Function();
 
-/// Strictly decodes crop-variety JSON supplied by an injected loader.
-final class CropVarietyDataSource {
-  const CropVarietyDataSource(this._jsonLoader);
+/// Strictly decodes tip-product JSON supplied by an injected loader.
+final class TipProductDataSource {
+  const TipProductDataSource(this._jsonLoader);
 
-  final CropVarietyJsonLoader _jsonLoader;
+  final TipProductJsonLoader _jsonLoader;
 
-  Future<List<CropVariety>> load() async {
+  Future<List<TipProduct>> load() async {
     late final String source;
     try {
       source = await _jsonLoader();
     } on Object catch (error) {
-      throw CropVarietyDataException(
-        'Unable to load crop variety data.',
+      throw TipProductDataException(
+        'Unable to load tip product data.',
         cause: error,
       );
     }
@@ -26,23 +26,23 @@ final class CropVarietyDataSource {
     try {
       decoded = jsonDecode(source);
     } on FormatException catch (error) {
-      throw CropVarietyDataException(
-        'Crop variety data must be valid JSON.',
+      throw TipProductDataException(
+        'Tip product data must be valid JSON.',
         cause: error,
       );
     }
 
     if (decoded is! List<Object?>) {
-      throw const CropVarietyDataException(
-        'Crop variety data must contain a JSON list.',
+      throw const TipProductDataException(
+        'Tip product data must contain a JSON list.',
       );
     }
 
-    final varieties = <CropVariety>[];
+    final products = <TipProduct>[];
     for (var index = 0; index < decoded.length; index++) {
       final rawRecord = decoded[index];
       if (rawRecord is! Map<Object?, Object?>) {
-        throw CropVarietyDataException(
+        throw TipProductDataException(
           'Record $index must be a JSON object.',
         );
       }
@@ -51,22 +51,22 @@ final class CropVarietyDataSource {
       try {
         record = Map<String, Object?>.from(rawRecord);
       } on Object catch (error) {
-        throw CropVarietyDataException(
+        throw TipProductDataException(
           'Record $index must use string field names.',
           cause: error,
         );
       }
 
       try {
-        varieties.add(CropVariety.fromJson(record));
-      } on CropVarietyDataException catch (error) {
-        throw CropVarietyDataException(
+        products.add(TipProduct.fromJson(record));
+      } on TipProductDataException catch (error) {
+        throw TipProductDataException(
           'Record $index: ${error.message}',
           cause: error,
         );
       }
     }
 
-    return List<CropVariety>.unmodifiable(varieties);
+    return List<TipProduct>.unmodifiable(products);
   }
 }

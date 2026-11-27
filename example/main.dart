@@ -1,33 +1,29 @@
-// ignore_for_file: avoid_print
-
 import 'package:flutter/widgets.dart';
-import 'package:ph_crop_varieties/ph_crop_varieties.dart';
+import 'package:ph_tip_product/ph_tip_product.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
-  final repository = CropVarietyRepository();
+  final repository = TipProductRepository();
 
-  final choices = await repository.getGenericVarieties(
-    lineCode: 'CR',
-    region: 1,
+  // Farmer address region_no = 13, selected CLTI form = ADSS (termType 1).
+  final plans = await repository.getAdssProducts(region: 13);
+
+  for (final plan in plans) {
+    // ignore: avoid_print
+    print(
+      '${plan.productDesc} '
+      '(id=${plan.tippProductId}, amountCover=${plan.amountCover})',
+    );
+  }
+
+  final selected = plans.first;
+  // Send these three fields to on-prem POST /api/clti_computation_adss:
+  // ignore: avoid_print
+  print(
+    'compute payload => '
+    'Region=${selected.region}, '
+    'AmountOfCover=${selected.amountCover}, '
+    'TermType=${selected.termType}',
   );
-
-  final selected = await repository.findGenericVariety(
-    lineCode: 'CR',
-    region: 1,
-    varietyName: 'CORN 150 DAYS',
-  );
-
-  print(choices.map((item) => item.varietyName));
-  print(selected?.varietyId); // 421
-  print(selected?.growthStage); // days130
-
-  // Actual varieties, including HV, retain the stage-first API.
-  final actualVarieties = await repository.getVarieties(
-    lineCode: 'HV',
-    region: 1,
-    growthStage: 'days100',
-  );
-  print(actualVarieties.map((item) => item.varietyName));
 }
